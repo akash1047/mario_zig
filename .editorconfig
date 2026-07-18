@@ -1,0 +1,37 @@
+# EditorConfig: https://editorconfig.org
+# Defaults derived from existing sources in this repo.
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# Zig toolchain (build.zig, src/**/*.zig) and package manifests
+[*.{zig,zon}]
+indent_style = space
+indent_size = 4
+
+# Nix (flake.nix and related expressions)
+[*.nix]
+indent_style = space
+indent_size = 2
+
+# JSON / lockfiles (flake.lock is generated JSON)
+[*.{json,lock}]
+indent_style = space
+indent_size = 2
+
+# Markdown: keep hard line-break trailing spaces
+[*.md]
+trim_trailing_whitespace = false
+indent_style = space
+indent_size = 2
+
+# Makefiles require tabs
+[Makefile]
+indent_style = tab

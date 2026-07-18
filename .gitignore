@@ -1,0 +1,44 @@
+# Zig build artifacts and local caches
+# (install prefix defaults to zig-out/; compiler cache is .zig-cache/)
+/zig-out/
+/.zig-cache/
+/zig-cache/
+
+# Nix: flake evaluation links and direnv local state
+# (keep .envrc and flake.lock tracked)
+/result
+/result-*
+/.direnv/
+
+# Local env / secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+*.code-workspace
+
+# Debug / coverage leftovers
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.so
+*.dylib
+*.dSYM/
+*.profraw
+*.profdata
+/coverage/
